@@ -6,13 +6,15 @@ These are great projects and I do recommend this type of conversion when the CRT
 However.....
 
 Maybe it's nostalgia or maybe I'm old fashioned but I really do like the way an image looks on a CRT particularly when I want to do some retro-gaming
-and completely gutting one of these machines just seemed wasteful to me because most of what I wanted to use was already beautifully included in the slot loading iMac. I wanted to upgrade the computer portion of the iMac without sacrificing the display and I also wanted to make sure that the iMac wasn't modified to the point where it couldn't be restored to its original state. In essence I wanted to convert the iMac G3 DV into a VGA monitor so that any modern computer could use it as a display.
+and completely gutting one of these machines just seemed wasteful to me because most of what I wanted to use was already beautifully included in the slot loading iMac. I wanted to upgrade the computer portion of the iMac without sacrificing the display and I also wanted to make sure that the iMac wasn't modified to the point where it couldn't be restored to its original state. In essence I wanted to convert the iMac G3 DV into a VGA monitor so that any modern computer could use it as a display in a non destructive way.
 
 Removing the logic board(the computer) exposed connectors on the chassis that made all of the connections to the rest of the iMac. These
 connectors connect the logic board to the analog board(The board that powers the CRT and the logic board), The IVAD board(the small circuit board on the back of the CRT), the speakers, the microphone, the headphone jacks, the power button and the LEDs.
 
 After documenting what each pin goes to these connectors I decided to make adapter boards that plug into these connectors to then have access to the
 speakers, the microphone, the power button, the headphone jacks and most importantly the CRT video input.
+The adapter boards were designed in KiCAD and the designs are placed in this repo for anyone to use and modify however they wish. The only thing
+I ask is that you share any modifications and improvements so that I and others can learn from you.
 
 
  
