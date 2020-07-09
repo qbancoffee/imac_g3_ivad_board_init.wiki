@@ -11,5 +11,8 @@ and completely gutting one of these machines just seemed wasteful to me because 
 Removing the logic board(the computer) exposed connectors on the chassis that made all of the connections to the rest of the iMac. These
 connectors connect the logic board to the analog board(The board that powers the CRT and the logic board), The IVAD board(the small circuit board on the back of the CRT), the speakers, the microphone, the headphone jacks, the power button and the LEDs.
 
+After documenting what each pin goes to these connectors I decided to make adapter boards that plug into these connectors to then have access to the
+speakers, the microphone, the power button, the headphone jacks and most importantly the CRT video input.
+
 
  
