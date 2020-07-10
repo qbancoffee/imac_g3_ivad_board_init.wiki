@@ -13,7 +13,7 @@ Removing the logic board(the motherboard) exposed two connectors on the chassis 
 <BR>
 
 ### Below is an image of the chassis with the logic board removed exposing the two connectors.<BR>
-[Click here to see the pin descriptions for these two connectors](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/connectors_and_boards.png?raw=true)
+[Click here to see the pin descriptions for these two connectors](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/connectors_and_boards.png)
 
 <BR>
 <BR>
@@ -35,6 +35,9 @@ Curiously the logic board isn't powered in the traditional way where one expects
 <BR>
 
 ### Below is an image illustrating how the power is routed through the Logic board to the Down Converter Board and back into the logic board.
+<BR>
+
+[Click here to see the pin descriptions for the Down Converter Board](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/imac_g3_slot_loading_pav_board.png)
 
 <BR>
 <BR>
