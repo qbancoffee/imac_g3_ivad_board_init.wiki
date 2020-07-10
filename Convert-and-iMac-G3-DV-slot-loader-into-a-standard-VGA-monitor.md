@@ -9,20 +9,35 @@ Maybe it's nostalgia or maybe I'm old fashioned but I really do like the way an 
 and completely gutting one of these machines just seemed wasteful to me because most of what I wanted to use was already beautifully included in the slot loading iMac. I wanted to upgrade the computer portion of the iMac without sacrificing the display and I also wanted to make sure that the iMac wasn't modified to the point where it couldn't be restored to its original state. In essence I wanted to convert the iMac G3 DV into a VGA monitor so that any modern computer could use it as a display in a non destructive way.
 
 Removing the logic board(the motherboard) exposed two connectors on the chassis that make all of the connections to the rest of the iMac. I called these connectors J20 and J22 because those are the designations on the mating header pins on the logic board. J22 connects the logic board to the analog board(The board that powers the CRT and the logic board), and J20 connects the IVAD board(the small circuit board on the back of the CRT) to the logic board. One can access the speakers, the microphone, the headphone jacks, the power button, and the LEDs via the J22 connector and one can access the IVAD board via the J20 connector. The J20 connector has the logic pins used to turn the analog board on and it has the I2C pins to send the initialization sequence that configures the CRT.
+<BR>
+<BR>
 
 ### Below is an image of the chassis with the logic board removed exposing the two connectors.
 
+<BR>
+<BR>
 <img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/chassis.jpg" width="1200">
-
+<BR>
+<BR>
 The analog board sits parallel to the logic board on the opposite side of the chassis and directly under the CRT.
+<BR>
+<BR>
 
 ### Below is an image of the analog board and the IVAD board with the CRT removed.
 
+<BR>
 <img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/analog_board.jpg" width="1200">
-
+<BR>
+<BR>
 Curiously the logic board isn't powered in the traditional way where one expects there to be a power supply directly connected to the mains power. In the case of the iMac G3 DV the mains goes straight into the analog board where it steps the mains voltage down to 48 volts AC. The 48 VAC is then supplied to the logic board via the J22 connector and routed through the logic board to the Down Converter Board where it is further stepped down and rectified to provide 12 volts DC, 5 volts DC, 3.3 volts DC and then routed back into the logic board so that it can turn on. I have seen people mistakenly call the Down Converter Board the PSU and honestly, I too thought it was the PSU until I started looking into it.
+<BR>
+<BR>
 
+### Below is an image illustrating how the power is routed through the Logic board to the Down Converter Board and back into the logic board.
 
+<BR>
+<BR>
+<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/logic_board_and_downconverter_board.jpg" width="1200">
 After documenting what each pin goes to these connectors I decided to make adapter boards that plug into these connectors to then have access to the
 speakers, the microphone, the power button, the headphone jacks and most importantly the CRT video input.
 The adapter boards were designed in KiCAD and the designs are placed in this repo for anyone to use and modify however they wish. The only thing
