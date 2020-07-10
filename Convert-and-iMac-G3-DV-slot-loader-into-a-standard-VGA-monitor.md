@@ -10,10 +10,15 @@ and completely gutting one of these machines just seemed wasteful to me because 
 
 Removing the logic board(the motherboard) exposed two connectors on the chassis that make all of the connections to the rest of the iMac. I called these connectors J20 and J22 because those are the designations on the mating header pins on the logic board. J22 connects the logic board to the analog board(The board that powers the CRT and the logic board), and J20 connects the IVAD board(the small circuit board on the back of the CRT) to the logic board. One can access the speakers, the microphone, the headphone jacks, the power button, and the LEDs via the J22 connector and one can access the IVAD board via the J20 connector. The J20 connector has the logic pins used to turn the analog board on and it has the I2C pins to send the initialization sequence that configures the CRT.
 
-Below is an image of the chassis with the logic board removed exposing the two connectors.
+### Below is an image of the chassis with the logic board removed exposing the two connectors.
 
 <img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/chassis.jpg" width="1200">
 
+The analog board sits parallel to the logic board on the opposite side of the chassis and directly under the CRT.
+
+### Below is an image of the analog board and the IVAD board with the CRT removed.
+
+<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/analog_board.jpg" width="1200">
 After documenting what each pin goes to these connectors I decided to make adapter boards that plug into these connectors to then have access to the
 speakers, the microphone, the power button, the headphone jacks and most importantly the CRT video input.
 The adapter boards were designed in KiCAD and the designs are placed in this repo for anyone to use and modify however they wish. The only thing
