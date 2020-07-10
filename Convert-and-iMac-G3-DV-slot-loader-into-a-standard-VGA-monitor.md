@@ -11,10 +11,12 @@ and completely gutting one of these machines just seemed wasteful to me because 
 Removing the logic board(the computer) exposed connectors on the chassis that made all of the connections to the rest of the iMac. These
 connectors connect the logic board to the analog board(The board that powers the CRT and the logic board), The IVAD board(the small circuit board on the back of the CRT), the speakers, the microphone, the headphone jacks, the power button and the LEDs.
 
+<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/chassis.jpg" width="1200">
+
 After documenting what each pin goes to these connectors I decided to make adapter boards that plug into these connectors to then have access to the
 speakers, the microphone, the power button, the headphone jacks and most importantly the CRT video input.
 The adapter boards were designed in KiCAD and the designs are placed in this repo for anyone to use and modify however they wish. The only thing
 I ask is that you share any modifications and improvements so that I and others can learn from you.
 
-![all three boards](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/imac_g3_adapter_boards.png)
+<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/imac_g3_adapter_boards.png" width="1200">
  
