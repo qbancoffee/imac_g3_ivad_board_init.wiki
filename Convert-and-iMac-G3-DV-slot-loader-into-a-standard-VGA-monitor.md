@@ -20,7 +20,7 @@ Removing the logic board(the motherboard) exposed two connectors on the chassis 
 <img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/chassis.jpg" width="1200">
 <BR>
 <BR>
-The analog board sits parallel to the logic board on the opposite side of the chassis and directly under the CRT.
+The analog board provides power to everything in the iMac G3 DV and contains the circuitry that drives the CRT. Without this board you can't use the CRT as a display. The board sits parallel to the logic board on the opposite side of the chassis and directly under the CRT. It is the board you can see when looking through the translucent case. 
 <BR>
 <BR>
 
