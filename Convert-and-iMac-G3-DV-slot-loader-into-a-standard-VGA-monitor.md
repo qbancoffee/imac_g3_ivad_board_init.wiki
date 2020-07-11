@@ -86,7 +86,7 @@ See the links below<BR>
 
 For my initial tests I unscrewed the J20 connector and cut into the wires. This works but it's messy so I recommend using [jumper wires](https://www.mouser.com/ProductDetail/BusBoard-Prototype-Systems/KIT-ZW-10x3?qs=sGAEpiMZZMtyU1cDF2RqUCemJQxhTH2G1z7JR0NBWoA%3D) to plug directly into the J20 connector.
 
-Below is a link to a video I made of shorting the pins and sending the initialization sequence. The second arduino you see in the video sends EDID information to a compute that connects to the VGA cable. The EDID information tells the computer what resolution and refresh rate to use.
+Below is a link to a video I made of shorting the pins and sending the initialization sequence. The second arduino you see in the video sends EDID information to a compute that connects to the VGA cable. The EDID information tells the computer what resolution and refresh rate to use but this point it isn't absolutely needed.
 
 [Powering the iMac without a logic board](https://youtu.be/MbTqhlqsKoY)
 
