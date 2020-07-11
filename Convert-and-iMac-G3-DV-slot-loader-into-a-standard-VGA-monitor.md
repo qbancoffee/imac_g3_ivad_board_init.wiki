@@ -79,7 +79,10 @@ Here are the steps the iMac takes to turn on.
 
 ## Fooling the Analog and the IVAD boards
 
-At this point it was clear to me that the Analog and IVAD boards could be "fooled" into "thinking" that an Apple issued logic board was installed and communicating with them. Minimally all that was needed was a way to short pins 6, 10, and 12 of the J20 connector and send the initialization sequence via I2C over pins 1, and 2 of the J20 connector. I just needed to capture the initialization sequence and luckily, user sparpet on macrumors had done just that!<BR> [Initialization sequence captured by sparpet](https://forums.macrumors.com/threads/imac-g3-mod-video-connector.1712095/post-25819428) 
+At this point it was clear to me that the Analog and IVAD boards could be "fooled" into "thinking" that an Apple issued logic board was installed and communicating with them. Minimally all that was needed was a way to short pins 6, 10, and 12 of the J20 connector, send the initialization sequence via I2C over pins 1, and 2 of the J20 connector and send video over pins 9, 11, 13, 15, adn 17 of the J20 connector. I just needed to capture the initialization sequence and splice in a VGA cable. luckily, user sparpet on macrumors had already captured the initialization sequence!<BR> 
+See the links below<BR>
+[Initialization sequence captured by sparpet](https://forums.macrumors.com/threads/imac-g3-mod-video-connector.1712095/post-25819428) <BR>
+[Splicing in a VGA cable](https://github.com/qbancoffee/imac_g3_ivad_board_init#Wiring-VGA-cable)<BR>
 
 For my initial tests I unscrewed the J20 connector and cut into the wires. This works but it's messy so I recommend using [jumper wires](https://www.mouser.com/ProductDetail/BusBoard-Prototype-Systems/KIT-ZW-10x3?qs=sGAEpiMZZMtyU1cDF2RqUCemJQxhTH2G1z7JR0NBWoA%3D) to plug directly into the J20 connector.
 
