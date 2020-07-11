@@ -59,9 +59,9 @@ This trickle voltage constantly powers a section of the logic board that must al
 
 ## Startup sequence
 
-Having tested and documented what I just described I now had enough information to start figuring out the steps taken by the iMac to startup.I then began measuring and capturing voltages and communications between the logic board and the IVAD board.
+Having tested and documented what I just described I now had enough information to start figuring out the steps taken by the iMac to startup. I then began measuring and capturing voltages and communications between the logic board and the IVAD board.
 
-Here is the sequence the iMac takes to turn on.
+Here are the steps the iMac takes to turn on.
 
 ### While the iMac is off
 
@@ -73,7 +73,7 @@ Here is the sequence the iMac takes to turn on.
 
 ### User presses power button
 
-* The partially powered logic board connects pin 6 (trickle voltage) of the J20 connector to pins 10 (PFW) and 12 (LP) of the J20 connector. This connection is what turns on the Down converter board which in turn powers on the logic board.
+* The partially powered logic board connects pin 6 (trickle voltage) of the J20 connector to pins 10 (PFW) and 12 (LP) of the J20 connector. This connection is what turns on the Down converter board which in turn powers on the logic board by providing 12, 5, and 3.3 volts DC.
 * The logic board is powered on and it then sends the initialization sequence to the IVAD board via pins 1 (SDA) and 2 (SCL) of the J20 connector. Pins 1 and 2 and a ground pin make up the I2C bus which is used for communications between the IVAD board and the logic board. The initialization sequence turns the CRT on and initializes the display by supplying a host of settings like horizontal position, vertical position, contrast, brightness ect...
 
 
