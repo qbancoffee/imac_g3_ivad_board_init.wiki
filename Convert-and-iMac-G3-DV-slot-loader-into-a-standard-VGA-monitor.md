@@ -81,10 +81,6 @@ Here are the steps the iMac takes to turn on.
 
 
 
-After documenting what each pin goes to these connectors I decided to make adapter boards that plug into these connectors to then have access to the
-speakers, the microphone, the power button, the headphone jacks and most importantly the CRT video input.
-The adapter boards were designed in KiCAD and the designs are placed in this repo for anyone to use and modify however they wish. The only thing
-I ask is that you share any modifications and improvements so that I and others can learn from you.
 
 
  
