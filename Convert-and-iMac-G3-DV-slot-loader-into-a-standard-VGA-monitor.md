@@ -77,9 +77,9 @@ Here are the steps the iMac takes to turn on.
 * The logic board is powered on and it then sends the initialization sequence to the IVAD board via pins 1 (SDA) and 2 (SCL) of the J20 connector. Pins 1 and 2 and a ground pin make up the I2C bus which is used for communications between the IVAD board and the logic board. The initialization sequence turns the CRT on and initializes the display by supplying a host of settings like horizontal position, vertical position, contrast, brightness ect...
 
 
-## Tricking the Analog and the IVAD boards
+## Fooling the Analog and the IVAD boards
 
-At this point it was clear to me that the Analog and IVAD boards could be "tricked" into "thinking" that an Apple issued logic board was installed and communicating with them. Minimally all that was needed was a way to short pins 6, 10, and 12 of the J20 connector and send the initialization sequence via I2C over pins 1, and 2 of the J20 connector. I just needed to capture the initialization sequence and luckily, user sparpet on macrumors had done just that!<BR> [Initialization sequence captured by sparpet](https://forums.macrumors.com/threads/imac-g3-mod-video-connector.1712095/post-25819428) 
+At this point it was clear to me that the Analog and IVAD boards could be "fooled" into "thinking" that an Apple issued logic board was installed and communicating with them. Minimally all that was needed was a way to short pins 6, 10, and 12 of the J20 connector and send the initialization sequence via I2C over pins 1, and 2 of the J20 connector. I just needed to capture the initialization sequence and luckily, user sparpet on macrumors had done just that!<BR> [Initialization sequence captured by sparpet](https://forums.macrumors.com/threads/imac-g3-mod-video-connector.1712095/post-25819428) 
 
 For my initial tests I unscrewed the J20 connector and cut into the wires. This works but it's messy so I recommend using [jumper wires](https://www.mouser.com/ProductDetail/BusBoard-Prototype-Systems/KIT-ZW-10x3?qs=sGAEpiMZZMtyU1cDF2RqUCemJQxhTH2G1z7JR0NBWoA%3D) to plug directly into the J20 connector.
 
