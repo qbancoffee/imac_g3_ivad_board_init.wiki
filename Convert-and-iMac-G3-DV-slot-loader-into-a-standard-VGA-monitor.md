@@ -56,6 +56,28 @@ Curiously the logic board isn't powered in the traditional way where one expects
 The IVAD board is powered directly by the analog board and it in turn sends 5 volts DC to the logic board via the J20 connector.
 This trickle voltage constantly powers a section of the logic board that must always monitor certain things while the iMac is in the off state. Specifically it monitors button presses from the power button and possibly power on signals from the USB connected keyboard. It is this circuitry that initiates the startup sequence that powers on the iMac. 
 
+
+## Startup sequence
+
+Having tested and documented the above I could start figuring out the steps taken by the iMac to startup so I began measuring and capturing voltages and communications between the logic board and the IVAD board.
+
+Here is the sequence the iMac takes to turn on.
+
+While the iMac is off
+
+* Plug the iMac into mains.
+* Analog board is partially energized.
+* Analog board supplies 5 volts DC to the IVAD board which in turn supplies 5 volts DC to the logic board via the J20 connector.
+* Analog board supplies 48 volts AC to the Down Converter Board via the J22 connector routed through the logic board.
+
+
+User presses power button.
+
+
+
+
+
+
 After documenting what each pin goes to these connectors I decided to make adapter boards that plug into these connectors to then have access to the
 speakers, the microphone, the power button, the headphone jacks and most importantly the CRT video input.
 The adapter boards were designed in KiCAD and the designs are placed in this repo for anyone to use and modify however they wish. The only thing
