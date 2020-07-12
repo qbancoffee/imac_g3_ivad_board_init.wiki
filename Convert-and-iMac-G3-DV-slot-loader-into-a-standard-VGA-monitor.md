@@ -80,9 +80,8 @@ Here are the steps the iMac takes to turn on.
 ## Fooling the Analog and the IVAD boards
 
 At this point it was clear to me that the Analog and IVAD boards could be "fooled" into "thinking" that an Apple issued logic board was installed and communicating with them. Minimally all that was needed was a way to short pins 6, 10, and 12 of the J20 connector, send the initialization sequence via I2C over pins 1, and 2 of the J20 connector and send video over pins 9, 11, 13, 15, adn 17 of the J20 connector. I just needed to capture the initialization sequence and splice in a VGA cable. luckily, user sparpet on macrumors had already captured the initialization sequence!<BR> 
-See the links below<BR>
+See the link below<BR>
 [Initialization sequence captured by sparpet](https://forums.macrumors.com/threads/imac-g3-mod-video-connector.1712095/post-25819428) <BR>
-[Splicing in a VGA cable](https://github.com/qbancoffee/imac_g3_ivad_board_init#Wiring-VGA-cable)<BR>
 
 For my initial tests I unscrewed the J20 connector and cut into the wires. This works but it's messy so I recommend using [jumper wires](https://www.mouser.com/ProductDetail/BusBoard-Prototype-Systems/KIT-ZW-10x3?qs=sGAEpiMZZMtyU1cDF2RqUCemJQxhTH2G1z7JR0NBWoA%3D) or making a wire harness to plug directly into the J20 connector.
 
@@ -90,9 +89,12 @@ For my initial tests I unscrewed the J20 connector and cut into the wires. This 
 <BR>
 <img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/harness.jpg" width="1200">
 <BR>
+<BR>
+
+[VGA cable pinout](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/vga_adapter.png)<BR>
 
 
-Below is a link to a video I made of shorting the pins and sending the initialization sequence. The second arduino you see in the video sends EDID information to a compute that connects to the VGA cable. The EDID information tells the computer what resolution and refresh rate to use but this point it isn't absolutely needed.
+Below is a link to a video I made of shorting the pins and sending the initialization sequence. The second arduino you see in the video sends EDID information to a computer that connects to the VGA cable. The EDID information tells the computer what resolution and refresh rate to use but this point it isn't absolutely needed.
 
 [Powering the iMac without a logic board](https://youtu.be/MbTqhlqsKoY)
 
