@@ -84,7 +84,13 @@ See the links below<BR>
 [Initialization sequence captured by sparpet](https://forums.macrumors.com/threads/imac-g3-mod-video-connector.1712095/post-25819428) <BR>
 [Splicing in a VGA cable](https://github.com/qbancoffee/imac_g3_ivad_board_init#Wiring-VGA-cable)<BR>
 
-For my initial tests I unscrewed the J20 connector and cut into the wires. This works but it's messy so I recommend using [jumper wires](https://www.mouser.com/ProductDetail/BusBoard-Prototype-Systems/KIT-ZW-10x3?qs=sGAEpiMZZMtyU1cDF2RqUCemJQxhTH2G1z7JR0NBWoA%3D) to plug directly into the J20 connector.
+For my initial tests I unscrewed the J20 connector and cut into the wires. This works but it's messy so I recommend using [jumper wires](https://www.mouser.com/ProductDetail/BusBoard-Prototype-Systems/KIT-ZW-10x3?qs=sGAEpiMZZMtyU1cDF2RqUCemJQxhTH2G1z7JR0NBWoA%3D) or making a wire harness to plug directly into the J20 connector.
+
+### Below is one one of the harnesses I made to plug directly into the J20 connector
+<BR>
+<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/harness.jpg" width="1200">
+<BR>
+
 
 Below is a link to a video I made of shorting the pins and sending the initialization sequence. The second arduino you see in the video sends EDID information to a compute that connects to the VGA cable. The EDID information tells the computer what resolution and refresh rate to use but this point it isn't absolutely needed.
 
