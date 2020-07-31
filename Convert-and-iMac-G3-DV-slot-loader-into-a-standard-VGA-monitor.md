@@ -122,9 +122,20 @@ There are a ton of EDA programs out there that I could of used to design these b
 <BR>
 <BR>
 
+### Below is the J22 board installed in the iMac.
+<BR>
+<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/j22_board.jpg" width="1200">
+<BR>
+<BR>
+
 ### Below is the down converter breakout board installed in the iMac.
 <BR>
 <img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/down_converter_breakout_board_installed.jpg" width="1200">
 <BR>
 <BR>
  
+### Below is the J20 and J22 boards installed in the iMac.
+<BR>
+<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/j20_and_j22_in_view.jpg" width="1200">
+<BR>
+<BR>
