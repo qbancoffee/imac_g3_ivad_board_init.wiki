@@ -98,6 +98,11 @@ Below is a link to a video I made of shorting the pins and sending the initializ
 
 [Powering the iMac without a logic board](https://youtu.be/MbTqhlqsKoY)
 
+## Sending EDID information to a computer.
+
+By this point I was having a lot of fun displaying video from many sources like a raspberry pi, computers running Windows 10, OSX, linux ect...
+This was really cool but it was really time consuming and error prone because I had to configure the computer with the resolutions and refresh rates supported by the iMac CRT. At times it was frustrating not to see this information magically appear in a drop down list when configuring displays on a computer so I decided to adapt [sketch](https://github.com/qbancoffee/edid_simulator) I wrote in 2017 to trick my computer into thinking an eMac "monitor" was connected to it, this [sketch](https://github.com/qbancoffee/edid_simulator) sent an EDID.
+Extended Display Identification Data (EDID) is a metadata format for display devices to describe their capabilities to a video source(your computer).
 
 
 
