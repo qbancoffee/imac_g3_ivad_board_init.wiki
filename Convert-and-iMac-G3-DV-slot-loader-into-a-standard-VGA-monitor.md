@@ -110,6 +110,12 @@ Oshimai and I went back in forth creating our own EDID's but oshimai was finally
 
 There are a ton of EDA programs out there that I could of used to design these boards but in the spirit of opensource I decided to design the boards using [KiCAD](https://kicad-pcb.org/) which is available to anyone on just about any platform. You can grab the schematics off of this repo and immediately start making changes using KiCAD if you so desired.
 
+There are PDF's of the schematics in the repo to quickly look at the designs but you should really use KiCAD to get more design information.
+<BR>
+* [Schematic for the J20 board.](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/pdfs/j20_schematic.pdf)
+* [Schematic for the J22 board.](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/pdfs/j22_schematic.pdf)
+* [Schematic for the down converter breakout board.](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/pdfs/down_converter_breakout_board_schematic.pdf)
+
 ### Below are the boards rendered using KiCAD
 <BR>
 <img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/imac_g3_adapter_boards.png" width="1200">
