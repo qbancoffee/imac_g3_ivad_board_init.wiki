@@ -106,6 +106,25 @@ EDID stands for Extended Display Identification Data and it is a metadata format
 
 Oshimai and I went back in forth creating our own EDID's but oshimai was finally able to extract a good EDID from an iMac G3 DV running linux. [He later posted it](https://forums.macrumors.com/threads/imac-g3-mod-video-connector.1712095/page-11?post=28359571#post-28359571) and this is the one that I use as the default EDID in the sketch. Having an EDID in hand and being able to send it to a computer upon request was the final push to design and order printed circuit boards or PCB's, to connect to the J20 and J22 chassis connectors. In essence these boards convert the iMac into a usable VGA monitor albeit with some quirks here and there.
 
+## Designing the PCB's
 
+There are a ton of EDA programs out there that I could of used to design these boards but in the spirit of opensource I decided to design the boards using [KiCAD](https://kicad-pcb.org/) which is available to anyone on just about any platform. You can grab the schematics off of this repo and immediately start making changes using KiCAD if you so desired.
 
+### Below are the boards rendered using KiCAD
+<BR>
+<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/imac_g3_adapter_boards.png" width="1200">
+<BR>
+<BR>
+
+### Below is the J20 board installed in the iMac.
+<BR>
+<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/j20_board.jpg" width="1200">
+<BR>
+<BR>
+
+### Below is the down converter breakout board installed in the iMac.
+<BR>
+<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/down_converter_breakout_board_installed.jpg" width="1200">
+<BR>
+<BR>
  
