@@ -141,6 +141,8 @@ There are PDF's of the schematics in the repo to quickly look at the designs but
 <BR>
  
 ### Below are the J20 and J22 boards installed in the iMac.
+The J20 board you see in this image is the first revision I made which used two micro-controllers, one for sending the EDID and one for sending the initialization sequence. The latest J20 board uses only one micro-controller.
+ 
 <BR>
 <img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/J20_and_J22_in_view.jpg" width="1200">
 <BR>
