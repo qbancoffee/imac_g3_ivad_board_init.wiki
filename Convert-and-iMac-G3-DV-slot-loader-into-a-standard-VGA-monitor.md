@@ -108,7 +108,7 @@ Oshimai and I went back in forth creating our own EDID's but oshimai was finally
 
 ## Designing the PCB's
 
-There are a ton of EDA programs out there that I could of used to design these boards but in the spirit of opensource I decided to design the boards using [KiCAD](https://kicad-pcb.org/) which is available to anyone on just about any platform. You can grab the schematics off of this repo and immediately start making changes using KiCAD if you so desired.
+There are a ton of EDA programs out there that I could of used to design these boards but in the spirit of open source I decided to design the boards using [KiCAD](https://kicad-pcb.org/) which is available to anyone on just about any platform. You can grab the schematics off of this repo and immediately start making changes using KiCAD if you so desired.
 
 There are PDF's of the schematics in the repo to quickly look at the designs but you should really use KiCAD to get more design information.
 <BR>
