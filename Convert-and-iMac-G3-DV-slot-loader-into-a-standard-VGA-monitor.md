@@ -161,4 +161,6 @@ KiCAD has a bit of learning curve to it but once you are familiar with its quirk
 
 You can open the PCB design and create the gerber files yourself but I've already done that for each board so all you have to do is download the zip archive and upload it to your PCB manufacturer of choice. Below are links to the gerber files for each board.
 <BR>
-[Download J20 gerber files](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/schematics_and_pcbs/imac_g3_333mhz_slot_loading_J20_adapter_board/gerbers/imac_g3_333mhz_slot_loading_J20_adapter_board.zip).
+- [Download J20 gerber files](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/schematics_and_pcbs/imac_g3_333mhz_slot_loading_J20_adapter_board/gerbers/imac_g3_333mhz_slot_loading_J20_adapter_board.zip).
+- [Download J22 gerber files](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/schematics_and_pcbs/imac_g3_slot_loading_J22_adapter_board/gerber/imac_g3_slot_loading_J22_adapter_board.zip)
+- [Download Down Converter Breakout board ](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/schematics_and_pcbs/imac_g3_down_converter_board_adapter/gerber/imac_g3_down_converter_board_adapter.zip)
