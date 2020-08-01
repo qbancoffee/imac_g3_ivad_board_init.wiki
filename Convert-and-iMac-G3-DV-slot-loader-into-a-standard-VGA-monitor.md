@@ -177,4 +177,8 @@ To order the components you'll need a Bill Of Materials or a BOM. I've included 
 <BR>
 - [View BOM for J20 board](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/schematics_and_pcbs/imac_g3_333mhz_slot_loading_J20_adapter_board/bill_of_materials.csv)
 - [View BOM for J22 board](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/schematics_and_pcbs/imac_g3_slot_loading_J22_adapter_board/bill_of_materials.csv)
-- [View BOM for Down Converter Breakout board](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/schematics_and_pcbs/imac_g3_down_converter_board_adapter/bill_of_materials.csv)
+- [View BOM for the Down Converter Breakout board](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/schematics_and_pcbs/imac_g3_down_converter_board_adapter/bill_of_materials.csv)
+
+The BOM includes pat numbers so you can order them from a vendor, manufacturer part numbers so can search for the parts sold by other vendors, reference numbers so you know where to place them on the PCB and it includes other nice pieces of information to help you along.
+
+One of my favorite vendors to use is digikey so I've included digikey part numbers in the BOMS and if yo downoad these BOM, you can directly upload them to digikey and the shopping cart will be automatically populated with these parts.
