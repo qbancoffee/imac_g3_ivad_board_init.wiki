@@ -175,7 +175,6 @@ Surface mount components are difficult to solder onto a board by hand but are pe
 
 To order the components you'll need a Bill Of Materials or a BOM. I've included a BOM for each board in the repo and just like the gerber files, they will be in the repo once you download it. Below are links to the BOM files for each board.
 <BR>
-- [Download BOM for J20 board]()
-- <a href="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/schematics_and_pcbs/imac_g3_333mhz_slot_loading_J20_adapter_board/bill_of_materials.csv" Download BOM for J20 board></a>
-- [Download BOM for J20 board]()
-- [Download BOM for Down Converter Breakout board]()
+- [View BOM for J20 board](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/schematics_and_pcbs/imac_g3_333mhz_slot_loading_J20_adapter_board/bill_of_materials.csv)
+- [View BOM for J22 board](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/schematics_and_pcbs/imac_g3_slot_loading_J22_adapter_board/bill_of_materials.csv)
+- [View BOM for Down Converter Breakout board](https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/schematics_and_pcbs/imac_g3_down_converter_board_adapter/bill_of_materials.csv)
