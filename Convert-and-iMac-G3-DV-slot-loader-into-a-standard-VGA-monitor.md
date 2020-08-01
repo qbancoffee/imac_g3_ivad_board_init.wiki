@@ -157,10 +157,20 @@ There are very nice EDA programs that will allow to design a PCB really quickly 
 I guess the question you might be asking is "Is there a specific PCB manufacturer I must use for a PCB designed with KiCAD?" The answer is no.
 PCB manufacturers will still take your business even if you've elected to use another piece of software for your design so long as you can provide the Gerber files for your design. The Gerber format is an open ASCII vector format for printed circuit board (PCB) designs. It is the de facto standard used by PCB industry software to describe the printed circuit board images: copper layers, solder mask, legend, drill data, etc.
 
-KiCAD has a bit of learning curve to it but once you are familiar with its quirks you'll find that having no limits on size, layers, components ect for your design is really nice and worth your investment in time. Also, being completely free, having no vendor association, and having no licensing issues  means that you can start using right it away without worries.
+KiCAD has a bit of learning curve to it but once you are familiar with its quirks you'll find that having no limits on size, layers, components ect for your design is really nice and worth your investment in time. Also, being completely free, having no vendor association, and having no licensing issues  means that you can start using right it away without worries and when you're done just create the gerber files.
 
 You can open the PCB design and create the gerber files yourself but I've already done that for each board so all you have to do is download the zip archive and upload it to your PCB manufacturer of choice. Below are links to the gerber files for each board.
 <BR>
 - [Download J20 gerber files](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/schematics_and_pcbs/imac_g3_333mhz_slot_loading_J20_adapter_board/gerbers/imac_g3_333mhz_slot_loading_J20_adapter_board.zip).
 - [Download J22 gerber files](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/schematics_and_pcbs/imac_g3_slot_loading_J22_adapter_board/gerber/imac_g3_slot_loading_J22_adapter_board.zip)
 - [Download Down Converter Breakout board ](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/schematics_and_pcbs/imac_g3_down_converter_board_adapter/gerber/imac_g3_down_converter_board_adapter.zip)
+
+There are a ton of PCB manufactures to choose from but recently I've been using [JLPCB](https://jlcpcb.com/) because the quality is good and they are well priced. JLPCB will even provide an automated online quote once the gerber files are uploaded. Once ordered they should arrive in the mail.
+Obviously you can use any PCB manufacturer you wish.
+
+## Assembling the boards
+
+Some manufacturers also have assembly services with costs varying based on the number of components, packaging and size of the board. I chose to design these boards using through hole components so that a hobbyist can assemble them using only a soldering iron and solder. Through hole components are much easier to work with because they are sized to handle with ones hands. Because they are designed to be soldered to the board by hand, through hole components make assembly more expensive because a lot of the times a person has to sit with a soldering iron in order to assemble the board.
+Surface mount components are difficult to solder onto a board by hand but are perfect for automated PCB assembly making it much cheaper when it comes to using an assembly service. I might make a surface mount version of the boards to that one can just order the boards and have them assembled at a reasonable price.
+
+In order to order the components
