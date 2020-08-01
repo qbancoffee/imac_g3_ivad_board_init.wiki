@@ -163,7 +163,7 @@ You can open the PCB design and create the gerber files yourself but I've alread
 <BR>
 - [Download J20 gerber files](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/schematics_and_pcbs/imac_g3_333mhz_slot_loading_J20_adapter_board/gerbers/imac_g3_333mhz_slot_loading_J20_adapter_board.zip).
 - [Download J22 gerber files](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/schematics_and_pcbs/imac_g3_slot_loading_J22_adapter_board/gerber/imac_g3_slot_loading_J22_adapter_board.zip)
-- [Download Down Converter Breakout board ](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/schematics_and_pcbs/imac_g3_down_converter_board_adapter/gerber/imac_g3_down_converter_board_adapter.zip)
+- [Download Down Converter Breakout board](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/schematics_and_pcbs/imac_g3_down_converter_board_adapter/gerber/imac_g3_down_converter_board_adapter.zip)
 
 There are a ton of PCB manufactures to choose from but recently I've been using [JLPCB](https://jlcpcb.com/) because the quality is good and they are well priced. JLPCB will even provide an automated online quote once the gerber files are uploaded. Once ordered they should arrive in the mail.
 Obviously you can use any PCB manufacturer you wish.
@@ -173,4 +173,9 @@ Obviously you can use any PCB manufacturer you wish.
 Some manufacturers also have assembly services with costs varying based on the number of components, packaging and size of the board. I chose to design these boards using through hole components so that a hobbyist can assemble them using only a soldering iron and solder. Through hole components are much easier to work with because they are sized to handle with ones hands. Because they are designed to be soldered to the board by hand, through hole components make assembly more expensive because a lot of the times a person has to sit with a soldering iron in order to assemble the board.
 Surface mount components are difficult to solder onto a board by hand but are perfect for automated PCB assembly making it much cheaper when it comes to using an assembly service. I might make a surface mount version of the boards to that one can just order the boards and have them assembled at a reasonable price.
 
-In order to order the components
+To order the components you'll need a Bill Of Materials or a BOM. I've included a BOM for each board in the repo and just like the gerber files, they will be in the repo once you download it. Below are links to the BOM files for each board.
+<BR>
+- [Download BOM for J20 board]()
+- <a href="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/schematics_and_pcbs/imac_g3_333mhz_slot_loading_J20_adapter_board/bill_of_materials.csv" Download BOM for J20 board>
+- [Download BOM for J20 board]()
+- [Download BOM for Down Converter Breakout board]()
