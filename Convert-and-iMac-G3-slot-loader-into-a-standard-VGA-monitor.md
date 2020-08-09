@@ -182,3 +182,5 @@ To order the components you'll need a Bill Of Materials or a BOM. I've included 
 The BOM includes part numbers so you can order them from a vendor, manufacturer part numbers so can search for the parts sold by other vendors, and other nice pieces of information to help you along.
 
 One of my favorite vendors to use is digikey so I've included digikey part numbers in the BOMS and if yo downoad these BOM, you can directly upload them to digikey and the shopping cart will be automatically populated with these parts.
+
+- [Interactive BOM for J20 board](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/schematics_and_pcbs/imac_g3_333mhz_slot_loading_J20_adapter_board/bom/ibom.html)
