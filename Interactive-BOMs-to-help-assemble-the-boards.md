@@ -1,3 +1,5 @@
+The following BOMs are interactive and allow you to keep track of the components that you've place. It was generated using an [Interactive HTML BOM plugin for KiCad](https://github.com/openscopeproject/InteractiveHtmlBom). These guys have done a fantastic job with this plugin! Below are links to the web pages that the plugin generated.
+
 - [Interactive BOM for the J20 board](https://htmlpreview.github.io/?https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/schematics_and_pcbs/imac_g3_333mhz_slot_loading_J20_adapter_board/bom/ibom.html)
 - [Interactive BOM for the J22 board](https://htmlpreview.github.io/?https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/schematics_and_pcbs/imac_g3_slot_loading_J22_adapter_board/bom/ibom.html)
 - [Interactive BOM for the Down Converter breakout board](https://htmlpreview.github.io/?https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/schematics_and_pcbs/imac_g3_down_converter_board_adapter/bom/ibom.html)
