@@ -148,7 +148,7 @@ The J20 board you see in this image is the first revision I made which used two 
 <BR>
 <BR>
 
-## Ordering the boards.
+## Ordering the boards and components.
 
 Many PCB manufacturers provide proprietary EDA software with nice and helpful features to help the user decrease the time and difficulty when designing a PCB. Unfortunately sometimes these programs will only allow you to order from that specific manufacturer. This is good for the manufacturer because it increases the odds that the person will order from them again because of the amount of time invested in learning to use that specific EDA program.
 
@@ -168,8 +168,6 @@ You can open the PCB design and create the gerber files yourself but I've alread
 There are a ton of PCB manufactures to choose from but recently I've been using [JLPCB](https://jlcpcb.com/) because the quality is good and they are well priced. JLPCB will even provide an automated online quote once the gerber files are uploaded. Once ordered they should arrive in the mail.
 Obviously you can use any PCB manufacturer you wish.
 
-## Assembling the boards
-
 Some manufacturers also have assembly services with costs varying based on the number of components, packaging and size of the board. I chose to design these boards using through hole components so that a hobbyist can assemble them using only a soldering iron and solder. Through hole components are much easier to work with because they are sized to handle with ones hands. Because they are designed to be soldered to the board by hand, through hole components make assembly more expensive because a lot of the times a person has to sit with a soldering iron in order to assemble the board.
 Surface mount components are difficult to solder onto a board by hand but are perfect for automated PCB assembly making it much cheaper when it comes to using an assembly service. I might make a surface mount version of the boards to that one can just order the boards and have them assembled at a reasonable price.
 
@@ -181,4 +179,14 @@ To order the components you'll need a Bill Of Materials or a BOM. I've included 
 
 The BOM includes part numbers so you can order them from a vendor, manufacturer part numbers so can search for the parts sold by other vendors, and other nice pieces of information to help you along.
 
-One of my favorite vendors to use is digikey so I've included digikey part numbers in the BOMS and if yo downoad these BOM, you can directly upload them to digikey and the shopping cart will be automatically populated with these parts.
+One of my favorite vendors to use is digikey so I've included digikey part numbers in the BOMS and if you downoad these BOMs, you can directly upload them to digikey and the shopping cart will be automatically populated with these parts.
+
+## Assembling the boards
+
+This is the part of the assembly process that some people find intimidating and makes them feel like it's beyond their capabilities. Soldering does require some skill but it really isn't too difficult. There are plenty of soldering tutorials on the internet that do a good job of explaining the basics. 
+
+- [Here is a soldering tutorial for through hole components that is short and good.](https://youtu.be/Qps9woUGkvI)
+
+You don't need an expensive soldering station and you can get away with something like [this budget soldering iron](https://www.amazon.com/GLE2016-Soldering-Adjustable-Temperature-Different/dp/B01N413T8U/ref=sr_1_1?dchild=1&keywords=through+hole+soldering+iron&qid=1597083145&sr=8-1).
+These days we solder with RoHS compliant solder because it's better for the environment but if you're new to soldering, an RoHS compliant solder may not be the best choice. Non-RoHS solder is easier to work with because the solder has a lower melting point and it's a better choice when using a budget soldering iron. When you buy a soldering iron and solder, make sure the soldering iron can reach the temperature needed to melt the solder you are using.
+
