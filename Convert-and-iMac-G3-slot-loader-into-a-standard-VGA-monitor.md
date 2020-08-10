@@ -190,3 +190,13 @@ This is the part of the assembly process that some people find intimidating and 
 You don't need an expensive soldering station and you can get away with something like [this budget soldering iron](https://www.amazon.com/GLE2016-Soldering-Adjustable-Temperature-Different/dp/B01N413T8U/ref=sr_1_1?dchild=1&keywords=through+hole+soldering+iron&qid=1597083145&sr=8-1).
 These days we solder with RoHS compliant solder because it's better for the environment but if you're new to soldering, an RoHS compliant solder may not be the best choice. Non-RoHS solder is easier to work with because the solder has a lower melting point and it's a better choice when using a budget soldering iron. When you buy a soldering iron and solder, make sure the soldering iron can reach the temperature needed to melt the solder you are using.
 
+Prepare
+- Using the BOM, pick out the componets for the board.
+- Make sure you have enough solder and possibly solder flux.
+- Make sure your soldering iron can melt your solder.
+- Make sure you have a moist sponge or copper sponge to clean the irons' tip.
+- Use the [interactive BOM](https://github.com/qbancoffee/imac_g3_ivad_board_init/wiki/Interactive-BOMs-to-help-assemble-the-boards) for the board you're assembling to see where each component is placed.
+
+Below are videos I made populating the boards with the components.
+
+- [Assembling the J20 adapter board](https://youtu.be/qILuajxscnE)
