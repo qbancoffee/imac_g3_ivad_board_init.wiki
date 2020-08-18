@@ -230,3 +230,5 @@ At this point the J20 board is ready for use.
 ### Programming the ATmega328-PU by using the included ISP(ICSP) header
 
 You can also program the micro-controller while installed in the J20 board and this is a great option when you need to rapidly test things as you're making changes to the code. If you have am ICSP programmer that is supported by the Arduino IDE then it's a matter of plugging the programmer into the ISP header (J3) and programming away. If you don't have an ICSP programmer but you own an Arduino UNO or clone then you're in luck because you can load the Arduino ISP code and use your Arduino as a programmer.
+
+[Here is a video showing it in action.](https://www.youtube.com/watch?v=dqxeiFkvuYg&t=78s)
