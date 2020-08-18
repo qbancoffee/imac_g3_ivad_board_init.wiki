@@ -201,3 +201,16 @@ Below are videos I made populating the boards with the components.
 
 - [Assembling the J20 adapter board](https://youtu.be/qILuajxscnE)
 - [Assembling the J22 adapter board](https://youtu.be/JCPRYKbwKyk)
+
+## Programming the J20 board.
+
+The micro-controller used in the J20 board is the ATmega328-PU which is the micro-controller used in the Arduino UNO development board which is considered by some to be the flagship Arduino development board and has huge community support. Another nice thing about this chip is that it comes in a DIP package which makes it ideal for hand soldering. 
+
+There are a handful of ways we can upload the [iMac G3 IVAD](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/imacG3IvadInit/imacG3IvadInit.ino) sketch to the J20 board which is convenient. The easiest method is just plugging the chip into an Arduino UNO board and programming it via the Arduino IDE the same as you would do with the original Arduino UNO.
+
+- Make sure Arduino UNO is not plugged into the computer or powered on.
+- Carefully remove existing ATmega328-PU chip from and Arduino UNO board.
+- Carefully place the blank ATmega328-PU into the empty DIP socket on the board.
+- Open Arduino IDE and under Tools-->Board Arduino/Genuino Uno is selected and that the correct port is selected. Tools-->Port.
+- Select Tools-->Burn Bootloader to load the Arduino boot loader.
+
