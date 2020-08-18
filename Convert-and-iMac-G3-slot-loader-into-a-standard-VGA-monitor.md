@@ -217,4 +217,8 @@ In order for this program to work, the i2c transmit buffer length constants must
 - Carefully place the blank ATmega328-PU into the empty DIP socket on the board.
 - Open Arduino IDE and under Tools-->Board Arduino/Genuino Uno is selected and that the correct port is selected. Tools-->Port.
 - Select Tools-->Burn Bootloader to load the Arduino boot loader.
+- Select Sketch-->Upload to burn the load the program onto the chip.
+- Close the IDE and unplug the Arduino UNO.
+- Carefully remove the newly programmed ATmega328-PU chip from and Arduino UNO board.
+-Carefully place the newly programmed ATmega328-PU chip into the DIP socket on the J20 board.
 
