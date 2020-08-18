@@ -200,3 +200,4 @@ Prepare
 Below are videos I made populating the boards with the components.
 
 - [Assembling the J20 adapter board](https://youtu.be/qILuajxscnE)
+- [Assembling the J22 adapter board](https://youtu.be/JCPRYKbwKyk)
