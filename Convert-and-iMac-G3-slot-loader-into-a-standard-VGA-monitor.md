@@ -220,5 +220,5 @@ In order for this program to work, the i2c transmit buffer length constants must
 - Select Sketch-->Upload to burn the load the program onto the chip.
 - Close the IDE and unplug the Arduino UNO.
 - Carefully remove the newly programmed ATmega328-PU chip from and Arduino UNO board.
--Carefully place the newly programmed ATmega328-PU chip into the DIP socket on the J20 board.
+- Carefully place the newly programmed ATmega328-PU chip into the DIP socket on the J20 board.
 
