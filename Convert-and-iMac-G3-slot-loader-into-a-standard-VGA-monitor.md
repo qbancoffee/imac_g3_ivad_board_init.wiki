@@ -208,7 +208,12 @@ The micro-controller used in the J20 board is the ATmega328-PU which is the micr
 
 There are a handful of ways we can upload the [iMac G3 IVAD](https://github.com/qbancoffee/imac_g3_ivad_board_init/raw/master/imacG3IvadInit/imacG3IvadInit.ino) sketch to the J20 board which is convenient. The easiest method is just plugging the chip into an Arduino UNO board and programming it via the Arduino IDE the same as you would do with the original Arduino UNO.
 
+
+Before programming the chip you have to change two values in two files included with the Arduino IDE so you need to know the IDE installation folder.
+In order for this program to work, the i2c transmit buffer length constants must be changed in two files. The Wire library has two buffers it uses for i2c transmissions "BUFFER_LENGTH" in "arduino_install_folder/hardware/arduino/avr/libraries/Wire/src/Wire.h" and "TWI_BUFFER_LENGTH" in "arduino_install_folder/hardware/arduino/avr/libraries/Wire/src/utility/twi.h" Both of these must be changed from 32 to 128 to be able to transmit the edid byte array in one shot.
+
 - Make sure Arduino UNO is not plugged into the computer or powered on.
+- 
 - Carefully remove existing ATmega328-PU chip from and Arduino UNO board.
 - Carefully place the blank ATmega328-PU into the empty DIP socket on the board.
 - Open Arduino IDE and under Tools-->Board Arduino/Genuino Uno is selected and that the correct port is selected. Tools-->Port.
