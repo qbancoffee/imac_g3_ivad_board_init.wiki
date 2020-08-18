@@ -212,13 +212,19 @@ There are a handful of ways we can upload the [iMac G3 IVAD](https://github.com/
 Before programming the chip you have to change two values in two files included with the Arduino IDE so you need to know the IDE installation folder.
 In order for this program to work, the i2c transmit buffer length constants must be changed in two files. The Wire library has two buffers it uses for i2c transmissions "BUFFER_LENGTH" in "arduino_install_folder/hardware/arduino/avr/libraries/Wire/src/Wire.h" and "TWI_BUFFER_LENGTH" in "arduino_install_folder/hardware/arduino/avr/libraries/Wire/src/utility/twi.h" Both of these must be changed from 32 to 128 to be able to transmit the edid byte array in one shot.
 
+### Programming the ATmega328-PU by plugging it into an Arduino UNO.
+
 - Make sure Arduino UNO is not plugged into the computer or powered on.
 - Carefully remove existing ATmega328-PU chip from and Arduino UNO board.
 - Carefully place the blank ATmega328-PU into the empty DIP socket on the board.
-- Open Arduino IDE and under Tools-->Board Arduino/Genuino Uno is selected and that the correct port is selected. Tools-->Port.
+- Open Arduino IDE and select Tools-->Board Arduino/Genuino Uno and make sure the correct port is selected under Tools-->Port.
 - Select Tools-->Burn Bootloader to load the Arduino boot loader.
-- Select Sketch-->Upload to burn the load the program onto the chip.
+- Select Sketch-->Upload to load the program onto the chip.
 - Close the IDE and unplug the Arduino UNO.
-- Carefully remove the newly programmed ATmega328-PU chip from and Arduino UNO board.
+- Carefully remove the newly programmed ATmega328-PU chip from the Arduino UNO board.
 - Carefully place the newly programmed ATmega328-PU chip into the DIP socket on the J20 board.
 
+
+At this point the J20 board is ready for use.
+
+### Programming the ATmega328-PU by using the included ISC header
