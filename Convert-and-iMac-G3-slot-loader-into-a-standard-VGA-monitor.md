@@ -213,7 +213,6 @@ Before programming the chip you have to change two values in two files included 
 In order for this program to work, the i2c transmit buffer length constants must be changed in two files. The Wire library has two buffers it uses for i2c transmissions "BUFFER_LENGTH" in "arduino_install_folder/hardware/arduino/avr/libraries/Wire/src/Wire.h" and "TWI_BUFFER_LENGTH" in "arduino_install_folder/hardware/arduino/avr/libraries/Wire/src/utility/twi.h" Both of these must be changed from 32 to 128 to be able to transmit the edid byte array in one shot.
 
 - Make sure Arduino UNO is not plugged into the computer or powered on.
-- 
 - Carefully remove existing ATmega328-PU chip from and Arduino UNO board.
 - Carefully place the blank ATmega328-PU into the empty DIP socket on the board.
 - Open Arduino IDE and under Tools-->Board Arduino/Genuino Uno is selected and that the correct port is selected. Tools-->Port.
