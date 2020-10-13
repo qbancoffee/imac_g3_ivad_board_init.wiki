@@ -232,3 +232,15 @@ At this point the J20 board is ready for use.
 You can also program the micro-controller while installed in the J20 board and this is a great option when you need to rapidly test things as you're making changes to the code. If you have am ICSP programmer that is supported by the Arduino IDE then it's a matter of plugging the programmer into the ISP header (J3) and programming away. If you don't have an ICSP programmer but you own an Arduino UNO or clone then you're in luck because you can load the Arduino ISP code and use your Arduino as a programmer.
 
 [Here is a video showing it in action.](https://www.youtube.com/watch?v=dqxeiFkvuYg&t=78s)
+
+
+### Wiring the adapter boards
+
+Most of the original connections in the iMac G3 were routed through the logic board. Since we've removed the logic board, some of these connections have to be made using wires.
+
+Below is a diagram showing the wiring. 
+<BR>
+<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/down_converter_breakout_board_installed.jpg" width="1200">
+<BR>
+<BR>
+
