@@ -240,7 +240,7 @@ Most of the original connections in the iMac G3 were routed through the logic bo
 
 Below is a diagram showing the wiring. 
 <BR>
-<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/down_converter_breakout_board_installed.jpg" width="1200">
+<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/basic_wiring.png" width="1200">
 <BR>
 <BR>
 
