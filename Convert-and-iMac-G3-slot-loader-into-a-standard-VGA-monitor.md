@@ -202,6 +202,16 @@ Below are videos I made populating the boards with the components.
 - [Assembling the J20 adapter board](https://youtu.be/qILuajxscnE)
 - [Assembling the J22 adapter board](https://youtu.be/JCPRYKbwKyk)
 
+## Wiring the adapter boards
+
+Most of the original connections in the iMac G3 were routed through the logic board. Since we've removed the logic board, some of these connections have to be made using wires. Below is the basic wiring that will allow you to turn the iMac on with its' own power button
+
+Below is a diagram showing the wiring. 
+<BR>
+<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/basic_wiring.png" width="1200">
+<BR>
+<BR>
+
 ## Programming the J20 board.
 
 The micro-controller used in the J20 board is the ATmega328-PU which is the micro-controller used in the Arduino UNO development board which is considered by some to be the flagship Arduino development board and has huge community support. Another nice thing about this chip is that it comes in a DIP package which makes it ideal for hand soldering. 
@@ -234,13 +244,6 @@ You can also program the micro-controller while installed in the J20 board and t
 [Here is a video showing it in action.](https://www.youtube.com/watch?v=dqxeiFkvuYg&t=78s)
 
 
-### Wiring the adapter boards
 
-Most of the original connections in the iMac G3 were routed through the logic board. Since we've removed the logic board, some of these connections have to be made using wires.
 
-Below is a diagram showing the wiring. 
-<BR>
-<img src="https://github.com/qbancoffee/imac_g3_ivad_board_init/blob/master/images/basic_wiring.png" width="1200">
-<BR>
-<BR>
 
