@@ -260,8 +260,8 @@ This is image illustrates how to wire an Arduino UNO to use as an ISP to program
 - [iMac G3 replacement speakers](https://www.ebay.com/itm/1-Pair-1-inch-4%CE%A9-4W-Full-range-Speaker-On-Stage-Crystal-Bluetooth-4-HARMAN-JBL/312949236971?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649) Takes a while to get but it's a perfect fit, worth the wait.
 - [iMac G3 replacement speakers](https://www.ebay.com/itm/2pcs-1-inch-4%CE%A9-4W-full-range-speaker-On-stage-Crystal-HiFi-Audio-For-HARMAN-JBL/162707444394?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649) Takes a while to get but it's a perfect fit, worth the wait.
 - [DC to DC converter for the Raspberry Pi 4](https://www.amazon.com/gp/product/B07ZQB6S3L/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) You'll need this to power the pi from the Down Converter Board.
-- [DC to DC converter for the Raspberry Pis with micro USB](https://www.amazon.com/gp/product/B00QTJWRFW/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
-- [90 degree 3.5mm audio connector](https://www.amazon.com/gp/product/B072TYZ89H/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) You'll need this to power the pi from the Down Converter Board.
+- [DC to DC converter for the Raspberry Pis with micro USB](https://www.amazon.com/gp/product/B00QTJWRFW/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) You'll need this to power the pi from the Down Converter Board.
+- [90 degree 3.5mm audio connector](https://www.amazon.com/gp/product/B072TYZ89H/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 
 
 
