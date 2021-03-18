@@ -247,6 +247,20 @@ This is image illustrates how to wire an Arduino UNO to use as an ISP to program
 
 [Here is a video showing it in action.](https://www.youtube.com/watch?v=dqxeiFkvuYg&t=78s)
 
+### Additional items you can use to add a raspberry pi.
+
+- [USB to serial TTL converter.](https://www.amazon.com/gp/product/B00QT7LQ88/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+- [Ground loop isolator](https://www.amazon.com/gp/product/B01L1NP7YI/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+- [Stereo amplifier(currently using)](https://www.amazon.com/gp/product/B00C4LB57A/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+- [Stereo amplifier(tested but requires soldering)](https://www.amazon.com/gp/product/B00C4LB57A/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+)
+-[HDMI to VGA converter for the Raspberry Pi 4](https://www.amazon.com/gp/product/B074SD9RTF/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+-[HDMI to VGA converter](https://www.amazon.com/gp/product/B07S2ZTNLV/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+-[HDMI to VGA converter](https://www.amazon.com/gp/product/B07C1DG17K/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+-[iMac G3 replacement speakers](https://www.ebay.com/itm/1-Pair-1-inch-4%CE%A9-4W-Full-range-Speaker-On-Stage-Crystal-Bluetooth-4-HARMAN-JBL/312949236971?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649)
+-[iMac G3 replacement speakers](https://www.ebay.com/itm/1-Pair-1-inch-4%CE%A9-4W-Full-range-Speaker-On-Stage-Crystal-Bluetooth-4-HARMAN-JBL/312949236971?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649)
+
+
 
 
 
