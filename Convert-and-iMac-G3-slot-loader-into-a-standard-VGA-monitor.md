@@ -252,8 +252,7 @@ This is image illustrates how to wire an Arduino UNO to use as an ISP to program
 - [USB to serial TTL converter.](https://www.amazon.com/gp/product/B00QT7LQ88/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 - [Ground loop isolator](https://www.amazon.com/gp/product/B01L1NP7YI/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 - [Stereo amplifier(currently using)](https://www.amazon.com/gp/product/B00C4LB57A/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
-- [Stereo amplifier(tested but requires soldering)](https://www.amazon.com/gp/product/B00C4LB57A/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
-)
+- [Stereo amplifier(tested but requires soldering)](https://www.amazon.com/gp/product/B00LODGV64/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 - [HDMI to VGA converter for the Raspberry Pi 4](https://www.amazon.com/gp/product/B074SD9RTF/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 - [HDMI to VGA converter](https://www.amazon.com/gp/product/B07S2ZTNLV/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 - [HDMI to VGA converter](https://www.amazon.com/gp/product/B07C1DG17K/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
