@@ -249,10 +249,10 @@ This is image illustrates how to wire an Arduino UNO to use as an ISP to program
 
 ### Additional items you can use to add a raspberry pi.
 
-- [USB to serial TTL converter.](https://www.amazon.com/gp/product/B00QT7LQ88/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
-- [Ground loop isolator](https://www.amazon.com/gp/product/B01L1NP7YI/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
-- [Stereo amplifier(currently using)](https://www.amazon.com/gp/product/B00C4LB57A/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
-- [Stereo amplifier(tested but requires soldering)](https://www.amazon.com/gp/product/B00LODGV64/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
+- [USB to serial TTL converter.](https://www.amazon.com/gp/product/B00QT7LQ88/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) You'll need this or something like it to establish a serial connection to he J20 board for use by the properties adjustment GUI.
+- [Ground loop isolator](https://www.amazon.com/gp/product/B01L1NP7YI/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) This will remove any buzzing caused by interference, an absolute must!
+- [Stereo amplifier(currently using)](https://www.amazon.com/gp/product/B00C4LB57A/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) This one is out of stock but you can probably find one like it.
+- [Stereo amplifier(tested but requires soldering)](https://www.amazon.com/gp/product/B00LODGV64/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) This is really cheap and works well. Unfortunately it requires a bit of soldering.
 - [HDMI to VGA converter for the Raspberry Pi 4](https://www.amazon.com/gp/product/B074SD9RTF/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 - [HDMI to VGA converter](https://www.amazon.com/gp/product/B07S2ZTNLV/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
 - [HDMI to VGA converter](https://www.amazon.com/gp/product/B07C1DG17K/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)
